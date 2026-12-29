@@ -1,0 +1,2 @@
+// omjer sirine i visine logotipa (alat/logotipi.py)
+const LOGO={"bakmaz": 0.98, "bipa": 1.0, "boskovic": 4.69, "boso": 0.73, "branka": 2.86, "bure": 4.85, "djelo": 1.43, "dm": 1.53, "eurospin": 1.01, "gavranovic": 6.96, "jadranka_trgovina": 4.68, "kaufland": 1.0, "konzum": 0.88, "ktc": 2.69, "lidl": 1.0, "lorenco": 2.6, "metro": 2.0, "mueller": 5.0, "ntl": 1.0, "pivac": 1.17, "plodine": 3.56, "ribola": 4.58, "robin": 3.64, "roto": 1.9, "spar": 5.81, "stanic": 3.2, "studenac": 6.96, "tommy": 1.0, "trgocentar": 5.0, "trgovina-krk": 3.0, "vrutak": 1.0, "zabac": 2.07};
